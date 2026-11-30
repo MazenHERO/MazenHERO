@@ -1,6 +1,8 @@
 # Hi, I'm Mazen
 
-I build tools for people running GDG workshops. One helps the instructor keep score during a session. The other helps the organizers share what happened afterward.
+I'm a machine learning engineer. For GDG workshops, I built Session Arena to track classroom participation and Recap Studio to turn event photos into shareable collages.
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/mazen-ahmed99/)
 
 ## GDG Session Arena
 
