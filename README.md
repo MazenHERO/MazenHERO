@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Mazen
 
-<!--
-**MazenHERO/MazenHERO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for people running GDG workshops. One helps the instructor keep score during a session. The other helps the organizers share what happened afterward.
 
-Here are some ideas to get you started:
+## GDG Session Arena
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I built a browser-based XP tracker for GDG AASTMT Cairo. The instructor can give points for a prediction, an explanation, or a bug fix while the class follows a live leaderboard in a separate projector window. Scores stay in the browser, and the instructor can export the results as CSV.
+
+[Run Session Arena and try a two-person session](https://github.com/MazenHERO/GDG-Session-Arena#try-a-two-person-session)
+
+## GDG Recap Studio
+
+I built a photo editor that helps organizers turn a workshop album into a recap. It ranks photos by detail and exposure, favors visually distinct shots, and lets the organizer swap or crop the selection before exporting a 1080 × 1350 collage. It also prepares editable captions for social posts and WhatsApp.
+
+[Explore Recap Studio and its Windows and Android downloads](https://github.com/MazenHERO/gdg-recap-studio#downloads)
